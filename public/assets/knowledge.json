@@ -1,0 +1,109 @@
+{
+  "sources": [
+    { "id": "young-adult-demo", "label": "The Young Adult demo", "url": "https://head.the-young-adult-afs.pages.dev/", "kind": "demo", "manualReview": true },
+    { "id": "young-adult-source", "label": "The Young Adult source code", "url": "https://github.com/gennext-ship-it/the-young-adult-afs", "kind": "repository", "manualReview": true },
+    { "id": "opinionbridge-showcase", "label": "OpinionBridge Devpost project", "url": "https://devpost.com/software/opinionbridge", "kind": "showcase", "manualReview": true },
+    { "id": "ai-sentinel-source", "label": "AI Sentinel source code", "url": "https://github.com/SudipEnter/ai-sentinel-autonomous", "kind": "repository", "manualReview": true },
+    { "id": "agriculture-source", "label": "Smart Agriculture Advisor source code", "url": "https://github.com/gennext-ship-it/Smart-Agriculture-Advisor-SAA", "kind": "repository", "manualReview": true },
+    { "id": "founder-linkedin", "label": "Founder LinkedIn", "url": "https://www.linkedin.com/in/sudip-majumder-lead", "kind": "contact", "manualReview": true },
+    { "id": "founder-email", "label": "Email the founder", "url": "mailto:super_ai_bharat@proton.me", "kind": "contact", "manualReview": false },
+    { "id": "github-profile", "label": "Super AI Bharat on GitHub", "url": "https://github.com/gennext-ship-it", "kind": "profile", "manualReview": true },
+    { "id": "ncfe-challenge", "label": "NCFE Innovate4FinLit challenge reference", "url": "https://ncfe.org.in/hackathon/", "kind": "reference", "manualReview": true }
+  ],
+  "records": [
+    {
+      "id": "young-adult",
+      "title": "The Young Adult – AI Finance Simulator",
+      "summary": "The Young Adult – AI Finance Simulator is an interactive financial-literacy demo. The public demo is at https://head.the-young-adult-afs.pages.dev/ and source code is at https://github.com/gennext-ship-it/the-young-adult-afs.",
+      "keywords": ["young adult", "finance", "financial literacy", "simulator", "money", "demo"],
+      "sourceIds": ["young-adult-demo", "young-adult-source"],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "opinionbridge",
+      "title": "OpinionBridge",
+      "summary": "OpinionBridge is an on-device-first project for comparing consultation notes and preparing questions for a visit. It does not give treatment recommendations. Its public showcase is the Devpost project at https://devpost.com/software/opinionbridge.",
+      "keywords": ["opinionbridge", "health", "consultation", "medical", "visit", "treatment"],
+      "sourceIds": ["opinionbridge-showcase"],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "ai-sentinel",
+      "title": "AI Sentinel",
+      "summary": "AI Sentinel is a defensive security orchestration project. The public artifact is source code, not a live service. JARVIS can describe its defensive purpose and link to the repository, but cannot guide exploits or target scanning.",
+      "keywords": ["ai sentinel", "sentinel", "security", "defensive", "cybersecurity", "repository"],
+      "sourceIds": ["ai-sentinel-source"],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "smart-agriculture-advisor",
+      "title": "Smart Agriculture Advisor",
+      "summary": "Smart Agriculture Advisor is a selected repository for a recommendation-engine design using crop, weather, soil, and satellite data.",
+      "keywords": ["agriculture", "smart agriculture", "advisor", "crop", "weather", "soil", "satellite"],
+      "sourceIds": ["agriculture-source"],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "reference-architecture",
+      "title": "Reference architecture",
+      "summary": "The reference design is local intake, local PII detection and masking, policy verification and approval, then execution of approved actions. Uncertain or disallowed payloads are blocked or routed for review. This is a reference design, not evidence that every project implements it. The public website's JARVIS does not inherit the enterprise architecture's PII assurance.",
+      "keywords": ["architecture", "reference", "pii", "privacy", "policy", "approval", "workflow", "enterprise"],
+      "sourceIds": [],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "founder-contact",
+      "title": "Founder and contact",
+      "summary": "The founder is Sudip Majumder, Solo Tech Developer & Agentic AI Architect. Contact the founder at super_ai_bharat@proton.me or through LinkedIn. Devpost links to the OpinionBridge project, not a verified founder profile.",
+      "keywords": ["founder", "contact", "email", "linkedin", "devpost", "sudip", "reach"],
+      "sourceIds": ["founder-email", "founder-linkedin", "opinionbridge-showcase"],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "credentials",
+      "title": "Founder-reported credentials",
+      "summary": "Founder-reported: Startup India BHASKAR registry ID IN-0526-9469JW. This is not a separate DPIIT recognition or government endorsement. Founder-reported: NCFE Innovate4FinLit Game Challenge 3rd Runner-Up for The Young Adult. The NCFE URL is a challenge reference, not proof of placement.",
+      "keywords": ["credential", "credentials", "startup india", "bhaskar", "dpiit", "ncfe", "runner-up", "award"],
+      "sourceIds": ["ncfe-challenge"],
+      "evidence": [
+        {
+          "claim": "Startup India · BHASKAR registry ID IN-0526-9469JW",
+          "status": "founder-reported",
+          "evidenceUrl": null
+        },
+        {
+          "claim": "NCFE Innovate4FinLit Game Challenge · 3rd Runner-Up, The Young Adult",
+          "status": "founder-reported",
+          "evidenceUrl": "https://ncfe.org.in/hackathon/",
+          "evidenceUrlPurpose": "Challenge reference only; not proof of placement."
+        }
+      ],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "privacy-and-deployment",
+      "title": "Privacy and deployment considerations",
+      "summary": "Deployment considerations include the UAE Personal Data Protection Law, relevant GCC jurisdictions, and EU GDPR where applicable. These are considerations, not a claim of certification or blanket compliance. The site guide is local by default. Optional cloud chat sends only the current typed message after user opt-in and best-effort screening; do not send sensitive information.",
+      "keywords": ["privacy", "gdpr", "uae", "gcc", "data", "cloud", "personal data"],
+      "sourceIds": [],
+      "contentStatus": "published",
+      "visible": true
+    },
+    {
+      "id": "nagarik-shield-pending",
+      "title": "Nagarik Shield",
+      "summary": "No public artifact is listed yet.",
+      "keywords": ["nagarik shield", "nagarik"],
+      "sourceIds": [],
+      "contentStatus": "pending-owner-confirmation",
+      "visible": false
+    }
+  ]
+}
